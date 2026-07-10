@@ -7,7 +7,7 @@ Key objectives: identify customer segments (New/Returning/Loyal), analyze revenu
 Tech stack: Python (pandas), PostgreSQL, Power BI
 Highlights:
 
-Cleaned and standardized an 18-column, 3,900-row dataset; imputed missing review ratings using category-level medians
-Engineered features (age_group, purchase_frequency_days) and ran a data-consistency check to remove a redundant column
-Wrote 10 SQL queries answering real business questions (revenue by gender, discount-dependent products, repeat-buyer subscription rates, etc.)
-Built an interactive Power BI dashboard with filters for subscription status, gender, category, and shipping type
+* Cleaned and standardized an 18-column, 3,900-row dataset; imputed missing review ratings using category-level medians
+* Engineered features (age_group, purchase_frequency_days) and ran a data-consistency check to remove a redundant column
+* Wrote 10 SQL queries answering real business questions (revenue by gender, discount-dependent products, repeat-buyer subscription rates, etc.)
+* Built an interactive Power BI dashboard with filters for subscription status, gender, category, and shipping type
